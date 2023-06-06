@@ -17,7 +17,7 @@
 
 ## tracing
 
-- [第一部分](p1/p1idx)
+- [第一部分](p1idx)
 
 
 ## refer.
