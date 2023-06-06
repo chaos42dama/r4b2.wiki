@@ -24,6 +24,8 @@
 
 ...TBD
 
+WikiName ~ 自动变成链接
+
 ## logging
 
 - 230606 ZQ init.
